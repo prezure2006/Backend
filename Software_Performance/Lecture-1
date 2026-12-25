@@ -1,0 +1,28 @@
+### Core Concept: The Camera Buffer Example (Zero Shutter Lag)
+
+How an application manages to capture the exact moment you want:
+
+- **Continuous buffering:** The camera captures frames every millisecond, discarding old ones and replacing them with new ones.
+- **Retroactive capture:** When you press the shutter, the app combines the last few buffered frames to construct the best possible image. (Google Pixel phones use this approach.)
+- **The takeaway:** The photo doesn't turn out great at the exact millisecond you click—it works because of the continuous background work happening _before_ you clicked.
+- **The trade-off:** Constantly writing and deleting unused frames drains battery and consumes resources. Optimization is all about managing these trade-offs.
+
+### Why Learn Performance Optimization in the Age of AI?
+
+If AI already knows these optimization tricks, what's the point of learning them yourself?
+
+- **Better problem solving:** Understanding the underlying mechanics turns you into a real problem solver who can take accountability for how your software behaves.
+- **Effective AI collaboration:** When you know what's actually slowing your app down, it's much easier to direct AI accurately.
+- **Token efficiency:** Giving specific, targeted instructions saves agent tokens and gets the job done faster without endless back-and-forth debugging.
+
+### What This Course Covers
+
+- **Bottleneck detection:** Learning to spot whether software is actively working, waiting to receive data, or struggling to send data back.
+- **The 16 core tricks:** Learning 16 foundational optimization techniques—and how to derive hundreds of other solutions from them.
+- **Categorized approach:** Grouping these tricks logically so they are easier to apply systematically.
+- **Full-stack scope:** Covering software, databases, dev tools, and how performance fits into every domain where software is used.
+
+### Course Structure & Prerequisites
+
+- **Progression:** Starts from the basics and builds up to advanced topics.
+- **Prerequisite:** Cloud won't be taught from scratch—you need to already know the fundamentals before diving into that part.
